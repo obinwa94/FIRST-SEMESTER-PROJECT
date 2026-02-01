@@ -1,0 +1,92 @@
+body {
+    margin: 100px;
+    background-color: rgb(94, 94, 94);
+}
+
+#calculator {
+    margin: auto;
+    background-color: #242530;
+    width: 400px;
+    height: 367px;
+    overflow: hidden;
+}
+
+
+#display {
+    box-shadow: 3px 3px 10px #191a24;
+    width: 350px;
+    height: 70px;
+    margin: 20px 20px 5px 20px;
+    padding-right: 10px;
+    font-size: 35px;
+    text-align: right;
+    border: none;
+    background-color: #3A3F77;
+    color: white;
+    border-radius: 30px;
+}
+
+#keys {
+    margin: auto;
+    width: 400px;
+    padding: 10px 25px 25px 25px;
+    gap: 10px;
+}
+
+
+.button {
+    width: 65px;
+    height: 45px;
+    border-radius: 30PX;
+    border: none;
+    background-color: #404258;
+    color: white;
+    font-size: 24px;
+    font-weight: 400px;
+    cursor: pointer;
+    box-shadow: 3px 3px 10px #191a24;
+    font-family:Arial, Helvetica, sans-serif;  
+    margin: 5px;  
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 50%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 60%);
+}
+
+
+.operator-btn {
+    box-shadow: 3px 3px 10px #191a24;
+    border-radius: 30PX;
+    border: none;
+    width: 45px;
+    height: 45px;
+    background-color: #F49D1A;
+    font-size: 24px;
+    font-weight: 400px;
+    margin: 5px;  
+}
+
+.operator-btn:hover {
+    background-color: rgb(214, 153, 21);
+}
+
+.operator-btn:active {
+    background-color: rgb(241, 178, 43);
+}
+
+
+.operator-equal{
+    border: none;
+    box-shadow: 3px 3px 10px #191a24;
+    font-size: 24px;
+    border-radius: 30PX;
+    font-weight: 400px;
+    width: 45px;
+    height: 45px;
+    background-color: #B2B2B2;
+    margin: 5px;
+}

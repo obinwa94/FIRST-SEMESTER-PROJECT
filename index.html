@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Calculator App</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div id="calculator">
+        <input id="display" readonly>
+        
+        <div id="keys">
+            <div>
+                <button onclick="appendToDisplay('1')" class="button">1</button>
+                <button onclick="appendToDisplay('2')" class="button">2</button>
+                <button onclick="appendToDisplay('3')" class="button">3</button>
+                <button onclick="appendToDisplay('*')" class="operator-btn">x</button>
+                <button onclick="appendToDisplay('/')" class="operator-btn">÷</button>
+            </div>
+            
+            <div>
+                <button onclick="appendToDisplay('4')" class="button">4</button>
+                <button onclick="appendToDisplay('5')" class="button">5</button>
+                <button onclick="appendToDisplay('6')" class="button">6</button>
+                <button onclick="appendToDisplay('+')" class="operator-btn">+</button>
+                <button onclick="appendToDisplay('-')" class="operator-btn">-</button>
+            </div>
+            
+            <div>
+                <button onclick="appendToDisplay('7')" class="button">7</button>
+                <button onclick="appendToDisplay('8')" class="button">8</button>
+                <button onclick="appendToDisplay('9')" class="button">9</button>
+                <button onclick="appendToDisplay('%')" class="operator-btn">%</button>
+                <button onclick="appendToDisplay('**')" class="operator-btn">^</button>
+            </div>
+            
+            <div>
+                <button onclick="appendToDisplay('.')" class="button">.</button>
+                <button onclick="appendToDisplay('0')" class="button">0</button>
+                <button onclick="deleteLast()" class="button">⌫</button>
+                <button onclick="clearDisplay()"p class="operator-btn">C</button>
+                <button onclick="calculate()" class="operator-equal">=</button>
+            </div>
+            
+        </div>
+    </div>
+    
+
+    <script src="./script.js"></script>
+</body>
+</html>
